@@ -13,6 +13,18 @@ I build offline-first Windows desktop utilities in **Rust + Tauri v2**, practica
 <table>
   <tr>
     <td width="300" align="center">
+      <a href="https://github.com/Aydrz/assetdeck/releases/download/v0.1.0/assetdeck-promo.mp4">
+        <img src="https://raw.githubusercontent.com/Aydrz/assetdeck/main/docs/media/assetdeck-promo.gif" alt="AssetDeck Promo Preview" width="280" />
+      </a>
+    </td>
+    <td>
+      <strong><a href="https://github.com/Aydrz/assetdeck">assetdeck</a></strong> &middot; <code>Rust</code> <code>Tauri v2</code> <code>SQLite FTS5</code><br />
+      Local-first, non-destructive creative asset library for Windows indexing RAW/PSD photos, LUTs, audio, video, and fonts offline.<br />
+      <a href="https://github.com/Aydrz/assetdeck/releases/latest">Pre-release v0.1.0</a> &middot; <a href="https://github.com/Aydrz/assetdeck/releases/download/v0.1.0/assetdeck-promo.mp4">HD Promo MP4</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="300" align="center">
       <a href="https://github.com/Aydrz/malingwarna/releases/download/v0.1.0/malingwarna-promo.mp4">
         <img src="https://raw.githubusercontent.com/Aydrz/malingwarna/main/docs/media/malingwarna-preview.gif" alt="MalingWarna Promo Preview" width="280" />
       </a>
