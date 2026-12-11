@@ -71,6 +71,18 @@ I build offline-first Windows desktop utilities in **Rust + Tauri v2**, practica
       <a href="https://github.com/Aydrz/kumi-public/releases/latest">Release v1.0.0</a> &middot; <a href="https://github.com/Aydrz/kumi-public/releases/download/v1.0.0/kumi-public-promo.mp4">HD Promo MP4</a>
     </td>
   </tr>
+  <tr>
+    <td width="300" align="center">
+      <a href="https://github.com/Aydrz/taksa/releases/download/v0.1.0/taksa-preview.mp4">
+        <img src="https://raw.githubusercontent.com/Aydrz/taksa/main/docs/media/taksa-preview.gif" alt="Taksa Promo Preview" width="280" />
+      </a>
+    </td>
+    <td>
+      <strong><a href="https://github.com/Aydrz/taksa">taksa</a></strong> &middot; <code>React 19</code> <code>TypeScript</code> <code>Capacitor 8</code><br />
+      Local-first finance Android APK and PWA with multi-book CRUD, 37 local wallet identities, PBKDF2 PIN lock, and SHA-256 OTA updates.<br />
+      <a href="https://github.com/Aydrz/taksa/releases/tag/v0.1.0">Pre-release v0.1.0</a> &middot; <a href="https://github.com/Aydrz/taksa/releases/download/v0.1.0/Taksa-v0.1.0.apk">Android APK</a> &middot; <a href="https://github.com/Aydrz/taksa/releases/download/v0.1.0/taksa-preview.mp4">HD Preview MP4</a>
+    </td>
+  </tr>
 </table>
 
 ---
@@ -78,5 +90,5 @@ I build offline-first Windows desktop utilities in **Rust + Tauri v2**, practica
 #### Core Stack & Tools
 
 - **Desktop & Systems:** Rust, Tauri v2, SQLite (WAL / FTS5), Windows Win32 APIs
-- **Web & Frontend:** React 19, TypeScript, Vite, Next.js, Tailwind CSS
+- **Web & Frontend:** React 19, TypeScript, Vite, Next.js, Tailwind CSS, Capacitor
 - **Media & Visual Production:** Sony Alpha, Adobe Lightroom, Adobe Photoshop, DaVinci Resolve, CapCut
