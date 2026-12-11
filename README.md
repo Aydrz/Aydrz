@@ -8,15 +8,70 @@ I build offline-first Windows desktop utilities in **Rust + Tauri v2**, practica
 
 ---
 
-#### Selected Open-Source Projects
+#### Selected Open-Source Projects (Live Promo Previews)
 
-| Repository | Stack | Overview |
-| :--- | :--- | :--- |
-| [**malingwarna**](https://github.com/Aydrz/malingwarna) | Rust, Tauri v2, React | Offline Windows color grading app that extracts Lightroom `.xmp` presets and `.cube` 3D LUTs from reference photos. |
-| [**cardpull**](https://github.com/Aydrz/cardpull) | Rust, Tauri v2, SHA-256 | Windows desktop utility that detects SD cards automatically and copies RAW photos and videos into structured event folders. |
-| [**karsa**](https://github.com/Aydrz/karsa) | JavaScript, Markdown | Offline-first personal AI memory vault starter kit with modular agent skills and local knowledge workflows. |
-| [**ForDoc**](https://github.com/Aydrz/ForDoc) | Agent Skill, DOCX/PDF | Formal and academic document production engine with strict layout standards, PRD templates, and multi-stage QA. |
-| [**kumi-public**](https://github.com/Aydrz/kumi-public) | TypeScript, React, PWA | Collaborative university schedule and assignment tracker with per-account completion status. |
+<table>
+  <tr>
+    <td width="300" align="center">
+      <a href="https://github.com/Aydrz/malingwarna/releases/download/v0.1.0/malingwarna-promo.mp4">
+        <img src="https://raw.githubusercontent.com/Aydrz/malingwarna/main/docs/media/malingwarna-preview.gif" alt="MalingWarna Promo Preview" width="280" />
+      </a>
+    </td>
+    <td>
+      <strong><a href="https://github.com/Aydrz/malingwarna">malingwarna</a></strong> &middot; <code>Rust</code> <code>Tauri v2</code> <code>React</code><br />
+      Offline Windows color grading app that extracts Adobe Lightroom <code>.xmp</code> presets and <code>.cube</code> 3D LUTs from reference photos.<br />
+      <a href="https://github.com/Aydrz/malingwarna/releases/latest">Release v0.1.0</a> &middot; <a href="https://github.com/Aydrz/malingwarna/releases/download/v0.1.0/malingwarna-promo.mp4">HD Promo MP4</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="300" align="center">
+      <a href="https://github.com/Aydrz/cardpull/releases/download/v1.0.0/cardpull-promo.mp4">
+        <img src="https://raw.githubusercontent.com/Aydrz/cardpull/main/docs/media/cardpull-preview.gif" alt="CardPull Promo Preview" width="280" />
+      </a>
+    </td>
+    <td>
+      <strong><a href="https://github.com/Aydrz/cardpull">cardpull</a></strong> &middot; <code>Rust</code> <code>Tauri v2</code> <code>SHA-256</code><br />
+      Offline Windows desktop utility that detects SD cards automatically and copies RAW photos and videos into structured event folders.<br />
+      <a href="https://github.com/Aydrz/cardpull/releases/latest">Release v1.0.0</a> &middot; <a href="https://github.com/Aydrz/cardpull/releases/download/v1.0.0/cardpull-promo.mp4">HD Promo MP4</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="300" align="center">
+      <a href="https://github.com/Aydrz/karsa/releases/download/v1.0.0/karsa-promo.mp4">
+        <img src="https://raw.githubusercontent.com/Aydrz/karsa/main/docs/media/karsa-preview.gif" alt="Karsa Promo Preview" width="280" />
+      </a>
+    </td>
+    <td>
+      <strong><a href="https://github.com/Aydrz/karsa">karsa</a></strong> &middot; <code>Markdown</code> <code>Agent Skills</code><br />
+      Offline-first personal AI memory vault starter kit with modular agent skills, templates, and local knowledge workflows.<br />
+      <a href="https://github.com/Aydrz/karsa/releases/latest">Release v1.0.0</a> &middot; <a href="https://github.com/Aydrz/karsa/releases/download/v1.0.0/karsa-promo.mp4">HD Promo MP4</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="300" align="center">
+      <a href="https://github.com/Aydrz/ForDoc/releases/download/v1.0.0/fordoc-promo.mp4">
+        <img src="https://raw.githubusercontent.com/Aydrz/ForDoc/main/docs/media/fordoc-preview.gif" alt="ForDoc Promo Preview" width="280" />
+      </a>
+    </td>
+    <td>
+      <strong><a href="https://github.com/Aydrz/ForDoc">ForDoc</a></strong> &middot; <code>Agent Skill</code> <code>DOCX</code> <code>PDF</code><br />
+      Formal and academic document production engine with strict layout standards, PRD templates, and 5-tier QA.<br />
+      <a href="https://github.com/Aydrz/ForDoc/releases/latest">Release v1.0.0</a> &middot; <a href="https://github.com/Aydrz/ForDoc/releases/download/v1.0.0/fordoc-promo.mp4">HD Promo MP4</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="300" align="center">
+      <a href="https://github.com/Aydrz/kumi-public/releases/download/v1.0.0/kumi-public-promo.mp4">
+        <img src="https://raw.githubusercontent.com/Aydrz/kumi-public/main/docs/media/kumi-public-preview.gif" alt="KuMi Public Promo Preview" width="280" />
+      </a>
+    </td>
+    <td>
+      <strong><a href="https://github.com/Aydrz/kumi-public">kumi-public</a></strong> &middot; <code>TypeScript</code> <code>React 19</code> <code>PWA</code><br />
+      Collaborative university schedule and assignment tracker web app and PWA with per-account completion status.<br />
+      <a href="https://github.com/Aydrz/kumi-public/releases/latest">Release v1.0.0</a> &middot; <a href="https://github.com/Aydrz/kumi-public/releases/download/v1.0.0/kumi-public-promo.mp4">HD Promo MP4</a>
+    </td>
+  </tr>
+</table>
 
 ---
 
