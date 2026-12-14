@@ -55,8 +55,20 @@ I build offline-first Windows desktop utilities in **Rust + Tauri v2**, practica
     </td>
     <td>
       <strong><a href="https://github.com/Aydrz/karsa">karsa</a></strong> &middot; <code>Markdown</code> <code>Agent Skills</code><br />
-      Offline-first personal AI memory vault starter kit with modular agent skills, templates, and local knowledge workflows.<br />
+      Offline-first personal AI memory vault starter kit with 64 curated skills (<code>ForDoc</code>, <code>yama</code>), templates, and local knowledge workflows.<br />
       <a href="https://github.com/Aydrz/karsa/releases/latest">Release v1.0.0</a> &middot; <a href="https://github.com/Aydrz/karsa/releases/download/v1.0.0/karsa-promo.mp4">HD Promo MP4</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="300" align="center">
+      <a href="https://github.com/Aydrz/yama/releases/download/v0.1/yama-promo.mp4">
+        <img src="https://raw.githubusercontent.com/Aydrz/yama/main/docs/media/yama-preview.gif" alt="Yama Promo Preview" width="280" />
+      </a>
+    </td>
+    <td>
+      <strong><a href="https://github.com/Aydrz/yama">yama</a></strong> &middot; <code>Agent Skill</code> <code>Devil's Pact</code> <code>TDD</code><br />
+      Two-gate reality arbiter and Complexity Exorcism skill that enforces <code>Execution Freeze</code> and lean <code>Scope Lock</code> contracts before writing PRDs or code.<br />
+      <a href="https://github.com/Aydrz/yama/releases/latest">Release v0.1</a> &middot; <a href="https://github.com/Aydrz/yama/releases/download/v0.1/yama-promo.mp4">HD Promo MP4</a> &middot; <a href="https://github.com/Aydrz/yama/releases/download/v0.1/yama-guidelines.pdf">Brand PDF</a>
     </td>
   </tr>
   <tr>
