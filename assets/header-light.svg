@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="Said Muhammad Naufal Muntazhar (Abinyaalwi) - GitHub Profile">
+  <rect width="1200" height="260" rx="14" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1.5"/>
+  <!-- Quiet editorial left accent bar -->
+  <rect x="44" y="48" width="4" height="164" rx="2" fill="#1E6BF1"/>
+
+  <!-- Left column: identity -->
+  <text x="72" y="76" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#57606A" letter-spacing="0.4">Abinyaalwi  /  @Aydrz  ·  South Kalimantan, Indonesia</text>
+  <text x="72" y="130" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="36" font-weight="600" fill="#1F2328" letter-spacing="-0.6">Said Muhammad Naufal Muntazhar</text>
+  <text x="72" y="168" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#424A53">Offline-first Windows tools, React web and mobile apps, and AI agent skills.</text>
+  <text x="72" y="204" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#656D76">Diskominfo Kab. Tapin  ·  Informatics Engineering, UNISKA MAB  ·  9 public repos</text>
+
+  <!-- Vertical divider -->
+  <line x1="816" y1="42" x2="816" y2="218" stroke="#D0D7DE" stroke-width="1"/>
+
+  <!-- Right column: 3-track index -->
+  <text x="848" y="80" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1E6BF1" font-weight="600">01</text>
+  <text x="878" y="80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#1F2328">Desktop</text>
+  <text x="1012" y="80" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#57606A">Rust + Tauri v2</text>
+  <line x1="848" y1="100" x2="1156" y2="100" stroke="#E1E6EC" stroke-width="1"/>
+
+  <text x="848" y="134" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1E6BF1" font-weight="600">02</text>
+  <text x="878" y="134" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#1F2328">Agent Skills</text>
+  <text x="1012" y="134" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#57606A">Memory + QA + Soul</text>
+  <line x1="848" y1="154" x2="1156" y2="154" stroke="#E1E6EC" stroke-width="1"/>
+
+  <text x="848" y="188" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1E6BF1" font-weight="600">03</text>
+  <text x="878" y="188" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#1F2328">Web &amp; Mobile</text>
+  <text x="1012" y="188" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#57606A">React 19 + TS</text>
+</svg>

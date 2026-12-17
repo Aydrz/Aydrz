@@ -1,118 +1,158 @@
-### Said Muhammad Naufal Muntazhar (`Abinyaalwi`)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg" />
+    <img src="assets/header-light.svg" alt="Said Muhammad Naufal Muntazhar (Abinyaalwi)" width="100%" />
+  </picture>
+</p>
 
-Public Information & Media Staff at **Diskominfo Kab. Tapin**, South Kalimantan, and Informatics Engineering undergraduate at **Universitas Islam Kalimantan (UNISKA) MAB Banjarbaru**.
+<p align="center">
+  <a href="https://abinyaalwi.my.id"><img src="https://img.shields.io/badge/Portfolio-abinyaalwi.my.id-1E6BF1?style=flat-square&logo=googlechrome&logoColor=FFFFFF" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/said-naufal-muntazhar"><img src="https://img.shields.io/badge/LinkedIn-said--naufal--muntazhar-0A66C2?style=flat-square&logo=linkedin&logoColor=FFFFFF" alt="LinkedIn" /></a>
+  <a href="https://manapas.vercel.app"><img src="https://img.shields.io/badge/Manapas.id-Shoe_Care-11161D?style=flat-square" alt="Manapas.id" /></a>
+</p>
 
-I build offline-first Windows desktop utilities in **Rust + Tauri v2**, practical web apps in **React + TypeScript**, and reusable AI agent workflows alongside daily photography, videography, and news archiving.
+<p align="center">
+  <a href="#desktop-utilities">Desktop Utilities (3)</a> &middot;
+  <a href="#ai-agent-skills-and-memory">AI Agent Skills (4)</a> &middot;
+  <a href="#web-and-mobile-apps">Web &amp; Mobile (2)</a> &middot;
+  <a href="#core-stack-and-tools">Stack &amp; Tools</a>
+</p>
 
-[Portfolio (abinyaalwi.my.id)](https://abinyaalwi.my.id) &middot; [LinkedIn](https://www.linkedin.com/in/said-naufal-muntazhar) &middot; [Manapas.id](https://manapas.vercel.app)
+Public Information and Media staff at **Diskominfo Kab. Tapin** (South Kalimantan) and Informatics Engineering undergraduate at **Universitas Islam Kalimantan (UNISKA) MAB Banjarbaru**. I build offline-first Windows desktop utilities in **Rust + Tauri v2**, web and Android apps in **React + TypeScript**, and reusable **AI agent skills** alongside photography, videography, and news archiving.
 
 ---
 
-#### Selected Open-Source Projects (Live Promo Previews)
+### Desktop utilities
 
 <table>
   <tr>
     <td width="300" align="center">
       <a href="https://github.com/Aydrz/assetdeck/releases/download/v0.1.0/assetdeck-promo.mp4">
-        <img src="https://raw.githubusercontent.com/Aydrz/assetdeck/main/docs/media/assetdeck-promo.gif" alt="AssetDeck Promo Preview" width="280" />
+        <img src="https://raw.githubusercontent.com/Aydrz/assetdeck/main/docs/media/assetdeck-promo.gif" alt="AssetDeck preview" width="280" />
       </a>
     </td>
     <td>
       <strong><a href="https://github.com/Aydrz/assetdeck">assetdeck</a></strong> &middot; <code>Rust</code> <code>Tauri v2</code> <code>SQLite FTS5</code><br />
-      Local-first, non-destructive creative asset library for Windows indexing RAW/PSD photos, LUTs, audio, video, and fonts offline.<br />
-      <a href="https://github.com/Aydrz/assetdeck/releases/latest">Pre-release v0.1.0</a> &middot; <a href="https://github.com/Aydrz/assetdeck/releases/download/v0.1.0/assetdeck-promo.mp4">HD Promo MP4</a>
+      Non-destructive creative asset library for Windows (10.20 MB, zero external DLLs). Indexes RAW/PSD photos, 3D LUTs, Lightroom <code>.xmp</code> presets, audio, video, fonts, and 2x2 mosaic folder previews offline.<br />
+      <a href="https://github.com/Aydrz/assetdeck/releases/tag/v0.1.0">Pre-release v0.1.0</a> &middot; <a href="https://github.com/Aydrz/assetdeck/releases/download/v0.1.0/assetdeck-promo.mp4">HD Promo MP4</a>
     </td>
   </tr>
   <tr>
     <td width="300" align="center">
       <a href="https://github.com/Aydrz/malingwarna/releases/download/v0.1.0/malingwarna-promo.mp4">
-        <img src="https://raw.githubusercontent.com/Aydrz/malingwarna/main/docs/media/malingwarna-preview.gif" alt="MalingWarna Promo Preview" width="280" />
+        <img src="https://raw.githubusercontent.com/Aydrz/malingwarna/main/docs/media/malingwarna-preview.gif" alt="MalingWarna preview" width="280" />
       </a>
     </td>
     <td>
-      <strong><a href="https://github.com/Aydrz/malingwarna">malingwarna</a></strong> &middot; <code>Rust</code> <code>Tauri v2</code> <code>React</code><br />
-      Offline Windows color grading app that extracts Adobe Lightroom <code>.xmp</code> presets and <code>.cube</code> 3D LUTs from reference photos.<br />
+      <strong><a href="https://github.com/Aydrz/malingwarna">malingwarna</a></strong> &middot; <code>Rust</code> <code>Tauri v2</code> <code>React 19</code><br />
+      Offline Windows color grading app (5.16 MB, zero external DLLs) that extracts Lightroom <code>.xmp</code> presets and <code>.cube</code> 3D LUTs from reference photos with zero-encode live canvas previews.<br />
       <a href="https://github.com/Aydrz/malingwarna/releases/latest">Release v0.1.0</a> &middot; <a href="https://github.com/Aydrz/malingwarna/releases/download/v0.1.0/malingwarna-promo.mp4">HD Promo MP4</a>
     </td>
   </tr>
   <tr>
     <td width="300" align="center">
       <a href="https://github.com/Aydrz/cardpull/releases/download/v1.0.0/cardpull-promo.mp4">
-        <img src="https://raw.githubusercontent.com/Aydrz/cardpull/main/docs/media/cardpull-preview.gif" alt="CardPull Promo Preview" width="280" />
+        <img src="https://raw.githubusercontent.com/Aydrz/cardpull/main/docs/media/cardpull-preview.gif" alt="CardPull preview" width="280" />
       </a>
     </td>
     <td>
       <strong><a href="https://github.com/Aydrz/cardpull">cardpull</a></strong> &middot; <code>Rust</code> <code>Tauri v2</code> <code>SHA-256</code><br />
-      Offline Windows desktop utility that detects SD cards automatically and copies RAW photos and videos into structured event folders.<br />
+      Offline Windows tray app (4.83 MB) that detects SD cards and copies RAW photos, JPEGs, and videos into structured event folders with atomic SHA-256 checks and safe eject.<br />
       <a href="https://github.com/Aydrz/cardpull/releases/latest">Release v1.0.0</a> &middot; <a href="https://github.com/Aydrz/cardpull/releases/download/v1.0.0/cardpull-promo.mp4">HD Promo MP4</a>
     </td>
   </tr>
+</table>
+
+### AI agent skills and memory
+
+<table>
   <tr>
     <td width="300" align="center">
       <a href="https://github.com/Aydrz/karsa/releases/download/v1.0.0/karsa-promo.mp4">
-        <img src="https://raw.githubusercontent.com/Aydrz/karsa/main/docs/media/karsa-preview.gif" alt="Karsa Promo Preview" width="280" />
+        <img src="https://raw.githubusercontent.com/Aydrz/karsa/main/docs/media/karsa-preview.gif" alt="Karsa preview" width="280" />
       </a>
     </td>
     <td>
-      <strong><a href="https://github.com/Aydrz/karsa">karsa</a></strong> &middot; <code>Markdown</code> <code>Agent Skills</code><br />
-      Offline-first personal AI memory vault starter kit with 64 curated skills (<code>ForDoc</code>, <code>yama</code>), templates, and local knowledge workflows.<br />
+      <strong><a href="https://github.com/Aydrz/karsa">karsa</a></strong> &middot; <code>Markdown</code> <code>Agent Skills</code> <code>PowerShell</code><br />
+      Offline-first personal AI memory vault starter kit with 66 skills (6 built-in including <code>ForDoc</code> and <code>yama</code>, plus 60 tracked upstream including <code>stop-slop</code> and optional <code>sakha</code>) across 7 AI editors.<br />
       <a href="https://github.com/Aydrz/karsa/releases/latest">Release v1.0.0</a> &middot; <a href="https://github.com/Aydrz/karsa/releases/download/v1.0.0/karsa-promo.mp4">HD Promo MP4</a>
     </td>
   </tr>
   <tr>
     <td width="300" align="center">
-      <a href="https://github.com/Aydrz/yama/releases/download/v0.1/yama-promo.mp4">
-        <img src="https://raw.githubusercontent.com/Aydrz/yama/main/docs/media/yama-preview.gif" alt="Yama Promo Preview" width="280" />
+      <a href="https://github.com/Aydrz/ForDoc/releases/download/v1.0.0/fordoc-promo.mp4">
+        <img src="https://raw.githubusercontent.com/Aydrz/ForDoc/main/docs/media/fordoc-preview.gif" alt="ForDoc preview" width="280" />
       </a>
     </td>
     <td>
-      <strong><a href="https://github.com/Aydrz/yama">yama</a></strong> &middot; <code>Agent Skill</code> <code>Devil's Pact</code> <code>TDD</code><br />
-      Two-gate reality arbiter and Complexity Exorcism skill that enforces <code>Execution Freeze</code> and lean <code>Scope Lock</code> contracts before writing PRDs or code.<br />
-      <a href="https://github.com/Aydrz/yama/releases/latest">Release v0.1</a> &middot; <a href="https://github.com/Aydrz/yama/releases/download/v0.1/yama-promo.mp4">HD Promo MP4</a> &middot; <a href="https://github.com/Aydrz/yama/releases/download/v0.1/yama-guidelines.pdf">Brand PDF</a>
+      <strong><a href="https://github.com/Aydrz/ForDoc">ForDoc</a></strong> &middot; <code>Python</code> <code>OOXML</code> <code>Agent Skill</code><br />
+      Zero-dependency document skill (<code>.docx</code> and <code>.pdf</code>) with Academic vs. Office intake, a mandatory 3-skill prose gate (<code>humanizer</code>, <code>antislop-copywriting</code>, <code>stop-slop</code>), 5 bundled MIT skills, weekly auto-sync, and 5-tier QA.<br />
+      <a href="https://github.com/Aydrz/ForDoc/releases/latest">Skill v0.1 (Release)</a> &middot; <a href="https://github.com/Aydrz/ForDoc/releases/download/v1.0.0/fordoc-promo.mp4">HD Promo MP4</a>
     </td>
   </tr>
   <tr>
     <td width="300" align="center">
-      <a href="https://github.com/Aydrz/ForDoc/releases/download/v1.0.0/fordoc-promo.mp4">
-        <img src="https://raw.githubusercontent.com/Aydrz/ForDoc/main/docs/media/fordoc-preview.gif" alt="ForDoc Promo Preview" width="280" />
+      <a href="https://github.com/Aydrz/sakha/releases/download/v0.10/sakha-promo.mp4">
+        <img src="https://raw.githubusercontent.com/Aydrz/sakha/main/docs/media/sakha-preview.gif" alt="Sakha preview" width="280" />
       </a>
     </td>
     <td>
-      <strong><a href="https://github.com/Aydrz/ForDoc">ForDoc</a></strong> &middot; <code>Agent Skill</code> <code>DOCX</code> <code>PDF</code><br />
-      Formal and academic document production engine with strict layout standards, PRD templates, and 5-tier QA.<br />
-      <a href="https://github.com/Aydrz/ForDoc/releases/latest">Release v1.0.0</a> &middot; <a href="https://github.com/Aydrz/ForDoc/releases/download/v1.0.0/fordoc-promo.mp4">HD Promo MP4</a>
+      <strong><a href="https://github.com/Aydrz/sakha">sakha</a></strong> &middot; <code>Agent Skill</code> <code>SOUL.md</code> <code>Python</code><br />
+      Nameable AI companion skill that starts blank, renames its own installed folder and slash command on first run via <code>transform_skill.py</code>, evolves locally in <code>~/.sakha/</code>, and keeps source code formal.<br />
+      <a href="https://github.com/Aydrz/sakha/releases/tag/v0.10">Release v0.10</a> &middot; <a href="https://github.com/Aydrz/sakha/releases/download/v0.10/sakha-promo.mp4">Preview MP4</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="300" align="center">
+      <a href="https://github.com/Aydrz/yama/releases/download/v0.1/yama-promo.mp4">
+        <img src="https://raw.githubusercontent.com/Aydrz/yama/main/docs/media/yama-preview.gif" alt="Yama preview" width="280" />
+      </a>
+    </td>
+    <td>
+      <strong><a href="https://github.com/Aydrz/yama">yama</a></strong> &middot; <code>Agent Skill</code> <code>Devil's Pact</code> <code>TDD</code><br />
+      Two-gate reality arbiter (496-word core, EN/ID) with a standalone devil-judge persona that enforces <code>Execution Freeze</code> and lean <code>Scope Lock</code> contracts before writing PRDs or code.<br />
+      <a href="https://github.com/Aydrz/yama/releases/latest">Release v0.1</a> &middot; <a href="https://github.com/Aydrz/yama/releases/download/v0.1/yama-promo.mp4">HD Promo MP4</a> &middot; <a href="https://github.com/Aydrz/yama/releases/download/v0.1/yama-guidelines.pdf">Brand PDF</a>
+    </td>
+  </tr>
+</table>
+
+### Web and mobile apps
+
+<table>
+  <tr>
+    <td width="300" align="center">
+      <a href="https://github.com/Aydrz/taksa/releases/download/v0.1.0/taksa-preview.mp4">
+        <img src="https://raw.githubusercontent.com/Aydrz/taksa/main/docs/media/taksa-preview.gif" alt="Taksa preview" width="280" />
+      </a>
+    </td>
+    <td>
+      <strong><a href="https://github.com/Aydrz/taksa">taksa</a></strong> &middot; <code>React 19</code> <code>TypeScript</code> <code>Capacitor 8</code><br />
+      Local-first finance Android APK and PWA with multi-book CRUD (<code>IDR</code>/<code>USD</code>), 37 local wallet identities, PBKDF2 PIN lock, and SHA-256 OTA updates. Built-in IndexedDB storage with no signup.<br />
+      <a href="https://github.com/Aydrz/taksa/releases/tag/v0.1.0">Pre-release v0.1.0</a> &middot; <a href="https://github.com/Aydrz/taksa/releases/download/v0.1.0/Taksa-v0.1.0.apk">Android APK</a> &middot; <a href="https://github.com/Aydrz/taksa/releases/download/v0.1.0/taksa-preview.mp4">HD Preview MP4</a>
     </td>
   </tr>
   <tr>
     <td width="300" align="center">
       <a href="https://github.com/Aydrz/kumi-public/releases/download/v1.0.0/kumi-public-promo.mp4">
-        <img src="https://raw.githubusercontent.com/Aydrz/kumi-public/main/docs/media/kumi-public-preview.gif" alt="KuMi Public Promo Preview" width="280" />
+        <img src="https://raw.githubusercontent.com/Aydrz/kumi-public/main/docs/media/kumi-public-preview.gif" alt="KuMi Public preview" width="280" />
       </a>
     </td>
     <td>
-      <strong><a href="https://github.com/Aydrz/kumi-public">kumi-public</a></strong> &middot; <code>TypeScript</code> <code>React 19</code> <code>PWA</code><br />
-      Collaborative university schedule and assignment tracker web app and PWA with per-account completion status.<br />
+      <strong><a href="https://github.com/Aydrz/kumi-public">kumi-public</a></strong> &middot; <code>React 19</code> <code>TypeScript</code> <code>Supabase</code><br />
+      Shared university schedule and assignment tracker PWA with per-account completion status, admin member CRUD, Local Demo mode, and optional Supabase + Web Push backend.<br />
       <a href="https://github.com/Aydrz/kumi-public/releases/latest">Release v1.0.0</a> &middot; <a href="https://github.com/Aydrz/kumi-public/releases/download/v1.0.0/kumi-public-promo.mp4">HD Promo MP4</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="300" align="center">
-      <a href="https://github.com/Aydrz/taksa/releases/download/v0.1.0/taksa-preview.mp4">
-        <img src="https://raw.githubusercontent.com/Aydrz/taksa/main/docs/media/taksa-preview.gif" alt="Taksa Promo Preview" width="280" />
-      </a>
-    </td>
-    <td>
-      <strong><a href="https://github.com/Aydrz/taksa">taksa</a></strong> &middot; <code>React 19</code> <code>TypeScript</code> <code>Capacitor 8</code><br />
-      Local-first finance Android APK and PWA with multi-book CRUD, 37 local wallet identities, PBKDF2 PIN lock, and SHA-256 OTA updates.<br />
-      <a href="https://github.com/Aydrz/taksa/releases/tag/v0.1.0">Pre-release v0.1.0</a> &middot; <a href="https://github.com/Aydrz/taksa/releases/download/v0.1.0/Taksa-v0.1.0.apk">Android APK</a> &middot; <a href="https://github.com/Aydrz/taksa/releases/download/v0.1.0/taksa-preview.mp4">HD Preview MP4</a>
     </td>
   </tr>
 </table>
 
 ---
 
-#### Core Stack & Tools
+### Core stack and tools
 
-- **Desktop & Systems:** Rust, Tauri v2, SQLite (WAL / FTS5), Windows Win32 APIs
-- **Web & Frontend:** React 19, TypeScript, Vite, Next.js, Tailwind CSS, Capacitor
-- **Media & Visual Production:** Sony Alpha, Adobe Lightroom, Adobe Photoshop, DaVinci Resolve, CapCut
+| Area | Stack |
+| :--- | :--- |
+| Desktop & systems | Rust, Tauri v2, SQLite (WAL / FTS5), Windows Win32 APIs, PowerShell |
+| Web & mobile | React 19, TypeScript, Vite, Next.js, Tailwind CSS, Capacitor, Supabase |
+| AI & automation | Agent skills (`SKILL.md`), Python 3 (stdlib OOXML / tooling), GitHub Actions |
+| Media production | Sony Alpha, Adobe Lightroom, Adobe Photoshop, DaVinci Resolve, CapCut |
