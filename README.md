@@ -75,13 +75,13 @@ Public Information and Media staff at **Diskominfo Kab. Tapin** (South Kalimanta
     </td>
     <td>
       <strong><a href="https://github.com/Aydrz/karsa">karsa</a></strong> &middot; <code>Markdown</code> <code>Agent Skills</code> <code>PowerShell</code><br />
-      Offline-first personal AI memory vault starter kit with 67 skills (6 built-in including <code>ForDoc</code> and <code>yama</code>, plus 61 tracked upstream including <code>naskah-id</code>, <code>stop-slop</code>, and optional <code>sakha</code>), tiered L0/L1/L2 boot, anti-poisoning provenance, and named presets across 7 AI editors.<br />
+      Offline-first personal AI memory vault starter kit with 55 curated skills (6 built-in including <code>ForDoc</code> and <code>yama</code>, plus 49 tracked upstream including <code>naskah-id</code>, <code>stop-slop</code>, optional <code>sakha</code>, and <code>sync_reference</code> auto-updating catalogs), tiered L0/L1/L2 boot, anti-poisoning provenance, and named presets across 7 AI editors.<br />
       <a href="https://github.com/Aydrz/karsa/releases/latest">Release v1.0.0</a> &middot; <a href="https://github.com/Aydrz/karsa/releases/download/v1.0.0/karsa-promo.mp4">HD Promo MP4</a>
     </td>
   </tr>
   <tr>
     <td width="300" align="center">
-      <a href="https://github.com/Aydrz/ForDoc/releases/download/v1.0.0/fordoc-promo.mp4">
+      <a href="https://github.com/Aydrz/ForDoc/releases/download/v1.2.0/fordoc-promo.mp4">
         <img src="https://raw.githubusercontent.com/Aydrz/ForDoc/main/docs/media/fordoc-preview.gif" alt="ForDoc preview" width="280" />
       </a>
     </td>
@@ -100,7 +100,7 @@ Public Information and Media staff at **Diskominfo Kab. Tapin** (South Kalimanta
     <td>
       <strong><a href="https://github.com/Aydrz/sakha">sakha</a></strong> &middot; <code>Agent Skill</code> <code>SOUL.md</code> <code>Python</code><br />
       Nameable AI companion skill (<code>v0.10</code>) that starts blank, renames its installed folder and slash trigger across runtimes via <code>transform_skill.py</code>, enforces operator-only anti-poisoning evolution in <code>~/.sakha/</code>, and keeps source code formal.<br />
-      <a href="https://github.com/Aydrz/sakha/releases/tag/v0.10">Release v0.10</a> &middot; <a href="https://github.com/Aydrz/sakha/releases/download/v0.10/sakha-promo.mp4">Preview MP4</a>
+      <a href="https://github.com/Aydrz/sakha/releases/tag/v0.10">Release v0.10</a> &middot; <a href="https://github.com/Aydrz/sakha/releases/download/v0.10/sakha-promo.mp4">HD Promo MP4</a>
     </td>
   </tr>
   <tr>
@@ -122,14 +122,14 @@ Public Information and Media staff at **Diskominfo Kab. Tapin** (South Kalimanta
 <table>
   <tr>
     <td width="300" align="center">
-      <a href="https://github.com/Aydrz/taksa/releases/download/v0.2.0/taksa-preview.mp4">
+      <a href="https://github.com/Aydrz/taksa/releases/download/v0.2.4.2/taksa-preview.mp4">
         <img src="https://raw.githubusercontent.com/Aydrz/taksa/main/docs/media/taksa-preview.gif" alt="Taksa preview" width="280" />
       </a>
     </td>
     <td>
       <strong><a href="https://github.com/Aydrz/taksa">taksa</a></strong> &middot; <code>React 19</code> <code>TypeScript</code> <code>Capacitor 8</code><br />
-      Local-first finance Android APK and PWA with multi-book CRUD (<code>IDR</code>/<code>USD</code>), 37 local wallet identities, Voice-to-Ledger (<code>id-ID</code>), offline ML Kit receipt OCR, <code>4x2</code> &amp; <code>4x1</code> Android home screen widgets, PBKDF2 PIN + Biometrics, and SHA-256 OTA updates.<br />
-      <a href="https://github.com/Aydrz/taksa/releases/tag/v0.2.1">Pre-release v0.2.1</a> &middot; <a href="https://github.com/Aydrz/taksa/releases/download/v0.2.1/Taksa-v0.2.1.apk">Android APK</a> &middot; <a href="https://github.com/Aydrz/taksa/releases/download/v0.2.0/taksa-preview.mp4">HD Preview MP4</a>
+      Local-first finance Android APK and PWA with multi-book CRUD (<code>IDR</code>/<code>USD</code>), 38 local wallet identities (incl. 24K Gold gram wallets), Pure Cashflow Planning, manual-stop Voice-to-Ledger, 2D ML Kit receipt OCR, <code>4x2</code> &amp; <code>4x1</code> Android home widgets, offline Android SAF Auto-Backup JSON, PBKDF2 PIN + Biometrics, and SHA-256 OTA updates.<br />
+      <a href="https://github.com/Aydrz/taksa/releases/tag/v0.2.4.2">Pre-release v0.2.4.2</a> &middot; <a href="https://github.com/Aydrz/taksa/releases/download/v0.2.4.2/Taksa-v0.2.4.2.apk">Android APK</a> &middot; <a href="https://github.com/Aydrz/taksa/releases/download/v0.2.4.2/taksa-preview.mp4">HD Preview MP4</a>
     </td>
   </tr>
   <tr>
