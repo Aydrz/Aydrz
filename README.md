@@ -87,8 +87,8 @@ Public Information and Media staff at **Diskominfo Kab. Tapin** (South Kalimanta
     </td>
     <td>
       <strong><a href="https://github.com/Aydrz/ForDoc">ForDoc</a></strong> &middot; <code>Python</code> <code>OOXML</code> <code>Agent Skill</code><br />
-      Zero-dependency document skill suite (<code>.docx</code> and <code>.pdf</code>) with Academic vs. Office intake, 6 presets (<code>A4</code>/<code>B5</code>/<code>F4</code>/<code>Letter</code>/<code>MONOGRAF</code>), 6 bundled MIT skills (<code>ForDoc</code>, <code>naskah-id</code> EYD V + OpenAlex verifier, <code>humanizer</code>, <code>antislop</code>, <code>antislop-copywriting</code>, <code>stop-slop</code>), weekly auto-sync, and 5-tier QA.<br />
-      <a href="https://github.com/Aydrz/ForDoc/releases/latest">Skill v0.2.0 (Release)</a> &middot; <a href="https://github.com/Aydrz/ForDoc/releases/download/v1.0.0/fordoc-promo.mp4">HD Promo MP4</a>
+      Zero-dependency document skill suite (<code>.docx</code> and <code>.pdf</code>) with Academic vs. Office intake, 6 presets (<code>A4</code>/<code>B5</code>/<code>F4</code>/<code>Letter</code>/<code>MONOGRAF</code>), zero-account academic research (<code>naskah-id</code> OpenAlex/Crossref + <code>Scientific Literature</code> compatible), 6 bundled MIT skills, weekly auto-sync, and 5-tier QA.<br />
+      <a href="https://github.com/Aydrz/ForDoc/releases/latest">Release v1.2.0 (Skill v0.2.0)</a> &middot; <a href="https://github.com/Aydrz/ForDoc/releases/download/v1.2.0/fordoc-promo.mp4">HD Promo MP4</a>
     </td>
   </tr>
   <tr>
