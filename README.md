@@ -75,7 +75,7 @@ Public Information and Media staff at **Diskominfo Kab. Tapin** (South Kalimanta
     </td>
     <td>
       <strong><a href="https://github.com/Aydrz/karsa">karsa</a></strong> &middot; <code>Markdown</code> <code>Agent Skills</code> <code>PowerShell</code><br />
-      Offline-first personal AI memory vault starter kit with 66 skills (6 built-in including <code>ForDoc</code> and <code>yama</code>, plus 60 tracked upstream including <code>stop-slop</code> and optional <code>sakha</code>) across 7 AI editors.<br />
+      Offline-first personal AI memory vault starter kit with 67 skills (6 built-in including <code>ForDoc</code> and <code>yama</code>, plus 61 tracked upstream including <code>naskah-id</code>, <code>stop-slop</code>, and optional <code>sakha</code>), tiered L0/L1/L2 boot, anti-poisoning provenance, and named presets across 7 AI editors.<br />
       <a href="https://github.com/Aydrz/karsa/releases/latest">Release v1.0.0</a> &middot; <a href="https://github.com/Aydrz/karsa/releases/download/v1.0.0/karsa-promo.mp4">HD Promo MP4</a>
     </td>
   </tr>
@@ -87,8 +87,8 @@ Public Information and Media staff at **Diskominfo Kab. Tapin** (South Kalimanta
     </td>
     <td>
       <strong><a href="https://github.com/Aydrz/ForDoc">ForDoc</a></strong> &middot; <code>Python</code> <code>OOXML</code> <code>Agent Skill</code><br />
-      Zero-dependency document skill (<code>.docx</code> and <code>.pdf</code>) with Academic vs. Office intake, a mandatory 3-skill prose gate (<code>humanizer</code>, <code>antislop-copywriting</code>, <code>stop-slop</code>), 5 bundled MIT skills, weekly auto-sync, and 5-tier QA.<br />
-      <a href="https://github.com/Aydrz/ForDoc/releases/latest">Skill v0.1 (Release)</a> &middot; <a href="https://github.com/Aydrz/ForDoc/releases/download/v1.0.0/fordoc-promo.mp4">HD Promo MP4</a>
+      Zero-dependency document skill suite (<code>.docx</code> and <code>.pdf</code>) with Academic vs. Office intake, 6 presets (<code>A4</code>/<code>B5</code>/<code>F4</code>/<code>Letter</code>/<code>MONOGRAF</code>), 6 bundled MIT skills (<code>ForDoc</code>, <code>naskah-id</code> EYD V + OpenAlex verifier, <code>humanizer</code>, <code>antislop</code>, <code>antislop-copywriting</code>, <code>stop-slop</code>), weekly auto-sync, and 5-tier QA.<br />
+      <a href="https://github.com/Aydrz/ForDoc/releases/latest">Skill v0.2.0 (Release)</a> &middot; <a href="https://github.com/Aydrz/ForDoc/releases/download/v1.0.0/fordoc-promo.mp4">HD Promo MP4</a>
     </td>
   </tr>
   <tr>
@@ -99,7 +99,7 @@ Public Information and Media staff at **Diskominfo Kab. Tapin** (South Kalimanta
     </td>
     <td>
       <strong><a href="https://github.com/Aydrz/sakha">sakha</a></strong> &middot; <code>Agent Skill</code> <code>SOUL.md</code> <code>Python</code><br />
-      Nameable AI companion skill that starts blank, renames its own installed folder and slash command on first run via <code>transform_skill.py</code>, evolves locally in <code>~/.sakha/</code>, and keeps source code formal.<br />
+      Nameable AI companion skill (<code>v0.10</code>) that starts blank, renames its installed folder and slash trigger across runtimes via <code>transform_skill.py</code>, enforces operator-only anti-poisoning evolution in <code>~/.sakha/</code>, and keeps source code formal.<br />
       <a href="https://github.com/Aydrz/sakha/releases/tag/v0.10">Release v0.10</a> &middot; <a href="https://github.com/Aydrz/sakha/releases/download/v0.10/sakha-promo.mp4">Preview MP4</a>
     </td>
   </tr>
