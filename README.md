@@ -122,14 +122,14 @@ Public Information and Media staff at **Diskominfo Kab. Tapin** (South Kalimanta
 <table>
   <tr>
     <td width="300" align="center">
-      <a href="https://github.com/Aydrz/taksa/releases/download/v0.1.0/taksa-preview.mp4">
+      <a href="https://github.com/Aydrz/taksa/releases/download/v0.2.0/taksa-preview.mp4">
         <img src="https://raw.githubusercontent.com/Aydrz/taksa/main/docs/media/taksa-preview.gif" alt="Taksa preview" width="280" />
       </a>
     </td>
     <td>
       <strong><a href="https://github.com/Aydrz/taksa">taksa</a></strong> &middot; <code>React 19</code> <code>TypeScript</code> <code>Capacitor 8</code><br />
-      Local-first finance Android APK and PWA with multi-book CRUD (<code>IDR</code>/<code>USD</code>), 37 local wallet identities, PBKDF2 PIN lock, and SHA-256 OTA updates. Built-in IndexedDB storage with no signup.<br />
-      <a href="https://github.com/Aydrz/taksa/releases/tag/v0.1.0">Pre-release v0.1.0</a> &middot; <a href="https://github.com/Aydrz/taksa/releases/download/v0.1.0/Taksa-v0.1.0.apk">Android APK</a> &middot; <a href="https://github.com/Aydrz/taksa/releases/download/v0.1.0/taksa-preview.mp4">HD Preview MP4</a>
+      Local-first finance Android APK and PWA with multi-book CRUD (<code>IDR</code>/<code>USD</code>), 37 local wallet identities, Voice-to-Ledger (<code>id-ID</code>), offline ML Kit receipt OCR, <code>4x2</code> &amp; <code>4x1</code> Android home screen widgets, PBKDF2 PIN + Biometrics, and SHA-256 OTA updates.<br />
+      <a href="https://github.com/Aydrz/taksa/releases/tag/v0.2.1">Pre-release v0.2.1</a> &middot; <a href="https://github.com/Aydrz/taksa/releases/download/v0.2.1/Taksa-v0.2.1.apk">Android APK</a> &middot; <a href="https://github.com/Aydrz/taksa/releases/download/v0.2.0/taksa-preview.mp4">HD Preview MP4</a>
     </td>
   </tr>
   <tr>
