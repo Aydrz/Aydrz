@@ -75,7 +75,7 @@ Public Information and Media staff at **Diskominfo Kab. Tapin** (South Kalimanta
     </td>
     <td>
       <strong><a href="https://github.com/Aydrz/karsa">karsa</a></strong> &middot; <code>Markdown</code> <code>Agent Skills</code> <code>PowerShell</code><br />
-      Offline-first personal AI memory vault starter kit with 55 curated skills (6 built-in including <code>ForDoc</code> and <code>yama</code>, plus 49 tracked upstream including <code>naskah-id</code>, <code>stop-slop</code>, optional <code>sakha</code>, and <code>sync_reference</code> auto-updating catalogs), tiered L0/L1/L2 boot, anti-poisoning provenance, and named presets across 7 AI editors.<br />
+      Offline-first personal AI memory vault starter kit with 61 curated skills (8 built-in including <code>ForDoc</code>, <code>yama</code>, <code>codegraph</code>, and <code>context-mode</code>, plus 53 tracked upstream including <code>caveman</code>, <code>naskah-id</code>, <code>stop-slop</code>, optional <code>sakha</code>, 3 <code>sync_reference</code> auto-updating references, MCP auto-wiring, and weekly Task Scheduler auto-update), tiered L0/L1/L2 boot, anti-poisoning provenance, and 5 named presets across 7 AI editors.<br />
       <a href="https://github.com/Aydrz/karsa/releases/latest">Release v1.0.0</a> &middot; <a href="https://github.com/Aydrz/karsa/releases/download/v1.0.0/karsa-promo.mp4">HD Promo MP4</a>
     </td>
   </tr>
