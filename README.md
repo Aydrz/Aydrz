@@ -154,5 +154,5 @@ Public Information and Media staff at **Diskominfo Kab. Tapin** (South Kalimanta
 | :--- | :--- |
 | Desktop & systems | Rust, Tauri v2, SQLite (WAL / FTS5), Windows Win32 APIs, PowerShell |
 | Web & mobile | React 19, TypeScript, Vite, Next.js, Tailwind CSS, Capacitor, Supabase |
-| AI & automation | Agent skills (`SKILL.md`), Python 3 (stdlib OOXML / tooling), GitHub Actions |
+| AI & automation | Agent skills (`SKILL.md`), MCP servers (`CodeGraph`, `Context Mode`), Python 3 (stdlib OOXML / tooling), GitHub Actions |
 | Media production | Sony Alpha, Adobe Lightroom, Adobe Photoshop, DaVinci Resolve, CapCut |
